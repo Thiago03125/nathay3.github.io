@@ -1,0 +1,32 @@
+body {
+  font-family: 'Playfair Display', serif;
+  background-image: url(resources/images/TR1B.jpg);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  margin: 0;
+}
+
+.text-container {
+  background-color: rgb(78, 78, 78);
+  padding: 40px;
+  border-radius: 10px;
+  box-shadow: 0 0 20px rgba(0, 0, 0, 0.1);
+  max-width: 600px;
+  text-align: center;
+}
+
+h1 {
+  font-size: 32px;
+  margin-bottom: 20px;
+  color: #fdf9f9;
+  font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif
+}
+
+p {
+  font-size: 18px;
+  line-height: 1.6;
+  color: #ffffff;
+  font-family:Verdana, Geneva, Tahoma, sans-serif
+}
